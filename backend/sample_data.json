@@ -1,0 +1,70 @@
+[
+    {
+        "model": "auth.user",
+        "pk": 1,
+        "fields": {
+            "username": "testuser",
+            "first_name": "",
+            "last_name": "",
+            "email": "test@example.com",
+            "password": "pbkdf2_sha256$600000$testpassword",
+            "is_staff": false,
+            "is_active": true,
+            "is_superuser": false,
+            "last_login": null,
+            "date_joined": "2025-11-02T16:00:00Z"
+        }
+    },
+    {
+        "model": "chat.conversation",
+        "pk": 1,
+        "fields": {
+            "title": "Sample Conversation 1",
+            "user": 1,
+            "start_time": "2025-11-02T16:00:00Z",
+            "end_time": "2025-11-02T16:30:00Z",
+            "status": "ended",
+            "summary": "This is a sample conversation about planning a trip to Japan."
+        }
+    },
+    {
+        "model": "chat.message",
+        "pk": 1,
+        "fields": {
+            "conversation": 1,
+            "sender": "user",
+            "content": "Hello, I want to plan a trip to Japan.",
+            "timestamp": "2025-11-02T16:01:00Z"
+        }
+    },
+    {
+        "model": "chat.message",
+        "pk": 2,
+        "fields": {
+            "conversation": 1,
+            "sender": "ai",
+            "content": "That sounds exciting! Japan is a wonderful destination. What kind of trip are you thinking about?",
+            "timestamp": "2025-11-02T16:02:00Z"
+        }
+    },
+    {
+        "model": "chat.message",
+        "pk": 3,
+        "fields": {
+            "conversation": 1,
+            "sender": "user",
+            "content": "I want to visit Tokyo and Kyoto for about 10 days.",
+            "timestamp": "2025-11-02T16:03:00Z"
+        }
+    },
+    {
+        "model": "chat.message",
+        "pk": 4,
+        "fields": {
+            "conversation": 1,
+            "sender": "ai",
+            "content": "Great choice! Tokyo and Kyoto are both amazing cities. For 10 days, you can spend 5 days in each. What time of year are you planning to go?",
+            "timestamp": "2025-11-02T16:04:00Z"
+        }
+    }
+]
